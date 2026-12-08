@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fresh Market Dark Palette -->
+    <color name="md_theme_primary">#6FD8A3</color>
+    <color name="md_theme_onPrimary">#003820</color>
+    <color name="md_theme_primaryContainer">#005232</color>
+    <color name="md_theme_onPrimaryContainer">#B7F0CC</color>
+
+    <color name="md_theme_secondary">#FFB59C</color>
+    <color name="md_theme_onSecondary">#5E1904</color>
+    <color name="md_theme_secondaryContainer">#852C0F</color>
+    <color name="md_theme_onSecondaryContainer">#FFDAD0</color>
+
+    <color name="md_theme_tertiary">#9ECAFF</color>
+    <color name="md_theme_onTertiary">#003258</color>
+    <color name="md_theme_tertiaryContainer">#0A4975</color>
+    <color name="md_theme_onTertiaryContainer">#D2E4FF</color>
+
+    <color name="md_theme_background">#111513</color>
+    <color name="md_theme_onBackground">#E4E8E3</color>
+    <color name="md_theme_surface">#111513</color>
+    <color name="md_theme_onSurface">#E4E8E3</color>
+    <color name="md_theme_surfaceVariant">#272D29</color>
+    <color name="md_theme_onSurfaceVariant">#B8C0B8</color>
+    <color name="md_theme_surfaceContainerLow">#171C19</color>
+    <color name="md_theme_surfaceContainer">#1D2320</color>
+    <color name="md_theme_surfaceContainerHigh">#262D29</color>
+    <color name="md_theme_outline">#8A9289</color>
+    <color name="md_theme_outlineVariant">#3A423C</color>
+    <color name="md_theme_error">#FFB4AB</color>
+    <color name="md_theme_onError">#690005</color>
+
+    <!-- Category Badges (Dark) -->
+    <color name="cat_produce_bg">#143A26</color>
+    <color name="cat_produce_fg">#86EFAC</color>
+    <color name="cat_bakery_bg">#3F2C0D</color>
+    <color name="cat_bakery_fg">#FCD34D</color>
+    <color name="cat_dairy_bg">#103349</color>
+    <color name="cat_dairy_fg">#7DD3FC</color>
+    <color name="cat_meat_bg">#451618</color>
+    <color name="cat_meat_fg">#FCA5A5</color>
+    <color name="cat_pantry_bg">#341B4D</color>
+    <color name="cat_pantry_fg">#D8B4FE</color>
+    <color name="cat_drinks_bg">#103B44</color>
+    <color name="cat_drinks_fg">#67E8F9</color>
+    <color name="cat_household_bg">#282E33</color>
+    <color name="cat_household_fg">#D1D5DB</color>
+    <color name="cat_other_bg">#2A2E2A</color>
+    <color name="cat_other_fg">#C7CBC4</color>
+</resources>

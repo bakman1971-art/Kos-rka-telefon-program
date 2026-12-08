@@ -1,0 +1,119 @@
+<resources>
+    <string name="app_name">Kosárka</string>
+
+    <!-- Navigation & Toolbar -->
+    <string name="nav_lists">Listáim</string>
+    <string name="nav_templates">Sablonok</string>
+    <string name="action_theme_toggle">Megjelenés (Világos / Sötét)</string>
+    <string name="theme_dialog_title">Válassz megjelenést</string>
+    <string name="theme_system">Rendszer követése</string>
+    <string name="theme_light">Világos mód</string>
+    <string name="theme_dark">Sötét mód</string>
+    <string name="cd_back">Vissza</string>
+    <string name="cd_list_options">Lista műveletek</string>
+    <string name="cd_edit_item">Tétel szerkesztése</string>
+    <string name="cd_quick_add">Gyors hozzáadás listához</string>
+    <string name="cd_delete">Törlés</string>
+    <string name="cd_empty_basket">Üres bevásárlókosár illusztráció</string>
+
+    <!-- Lists Dashboard -->
+    <string name="lists_subtitle">Szervezd a bevásárlást boltonként vagy alkalmakként</string>
+    <string name="lists_search_hint">Keresés a listák között…</string>
+    <string name="new_list_fab">Új lista</string>
+    <string name="empty_lists_title">Még nincs bevásárlólistád</string>
+    <string name="empty_lists_desc">Hozz létre egy új listát boltonként vagy alkalom szerint, esetleg indíts egy kész sablonból.</string>
+    <string name="list_progress_format">%1$d / %2$d megvéve</string>
+    <string name="list_empty_items">Üres lista</string>
+    <string name="list_done_badge">Kész</string>
+    <string name="duplicate_suffix">(másolat)</string>
+
+    <!-- List Menu Actions -->
+    <string name="action_open_list">Megnyitás</string>
+    <string name="action_edit_list">Szerkesztés</string>
+    <string name="action_duplicate_list">Duplikálás</string>
+    <string name="action_save_as_template">Mentés sablonként</string>
+    <string name="action_delete_list">Lista törlése</string>
+    <string name="confirm_delete_list_title">Törlöd a listát?</string>
+    <string name="confirm_delete_list_msg">A(z) „%1$s” lista és az összes benne lévő tétel végleg törlődik.</string>
+
+    <!-- List Editor -->
+    <string name="editor_new_list_title">Új bevásárlólista</string>
+    <string name="editor_edit_list_title">Lista szerkesztése</string>
+    <string name="hint_list_name">Lista neve (pl. Heti nagybevásárlás)</string>
+    <string name="hint_store_occasion">Bolt vagy alkalom (pl. Szupermarket, Piac)</string>
+    <string name="label_color_tag">Színjelölés</string>
+    <string name="error_list_name_required">Add meg a lista nevét!</string>
+    <string name="btn_save">Mentés</string>
+    <string name="btn_cancel">Mégse</string>
+    <string name="btn_delete">Törlés</string>
+
+    <!-- List Detail -->
+    <string name="add_item_fab">Új tétel</string>
+    <string name="items_search_hint">Keresés a tételek között…</string>
+    <string name="filter_all">Összes</string>
+    <string name="section_to_buy">Megvásárolandó (%1$d)</string>
+    <string name="section_in_basket">Kosárban (%1$d)</string>
+    <string name="empty_items_title">Ez a lista még üres</string>
+    <string name="empty_items_desc">Adj hozzá tételeket alul a „+ Új tétel” gombbal, vagy vegyél fel termékeket a Sablonok fülről.</string>
+    <string name="action_clear_checked">Kipipáltak törlése</string>
+    <string name="action_uncheck_all">Összes pipálás visszaállítása</string>
+    <string name="snackbar_item_deleted">„%1$s” törölve</string>
+    <string name="snackbar_undo">Visszavonás</string>
+    <string name="msg_checked_cleared">A kipipált tételek törölve.</string>
+    <string name="msg_template_saved">Lista elmentve sablonként!</string>
+
+    <!-- Item Editor -->
+    <string name="editor_new_item_title">Új tétel hozzáadása</string>
+    <string name="editor_edit_item_title">Tétel szerkesztése</string>
+    <string name="hint_item_name">Termék neve (pl. Tej, Kovászos kenyér)</string>
+    <string name="label_frequent_suggestions">Gyakori javaslatok</string>
+    <string name="hint_quantity">Mennyiség</string>
+    <string name="label_unit">Mértékegység</string>
+    <string name="label_category">Kategória</string>
+    <string name="hint_note">Megjegyzés (opcionális, pl. márka, méret)</string>
+    <string name="error_item_name_required">Add meg a termék nevét!</string>
+    <string name="error_invalid_quantity">Adj meg érvényes mennyiséget!</string>
+    <string name="cd_decrease_qty">Mennyiség csökkentése</string>
+    <string name="cd_increase_qty">Mennyiség növelése</string>
+
+    <!-- Categories -->
+    <string name="category_produce">Zöldség-gyümölcs</string>
+    <string name="category_bakery">Pékáru</string>
+    <string name="category_dairy">Tejtermék</string>
+    <string name="category_meat">Hús és felvágott</string>
+    <string name="category_pantry">Kamra és alapanyag</string>
+    <string name="category_drinks">Italok</string>
+    <string name="category_household">Háztartás</string>
+    <string name="category_other">Egyéb</string>
+
+    <!-- Templates & Frequent Items -->
+    <string name="tab_templates">Sablonok</string>
+    <string name="tab_frequent">Gyakori tételek</string>
+    <string name="badge_built_in">Alap sablon</string>
+    <string name="badge_custom">Saját sablon</string>
+    <string name="template_items_count">%1$d tétel</string>
+    <string name="btn_use_template">Használat</string>
+    <string name="new_template_fab">Új sablon</string>
+    <string name="new_frequent_fab">Új gyakori tétel</string>
+    <string name="frequent_search_hint">Gyakori tételek keresése…</string>
+    <string name="frequent_usage_format">%1$dx használva</string>
+    <string name="choose_target_title">Hová adjuk hozzá?</string>
+    <string name="option_new_list_from_template">Új lista létrehozása ebből a sablonból</string>
+    <string name="option_append_to_list">Hozzáadás meglévő listához:</string>
+    <string name="choose_list_for_item_title">Melyik listához adjuk hozzá?</string>
+    <string name="no_lists_yet_msg">Előbb hozz létre egy bevásárlólistát!</string>
+    <string name="msg_added_to_list">Hozzáadva a(z) „%1$s” listához</string>
+    <string name="msg_template_applied_new">Új lista létrehozva: „%1$s”</string>
+
+    <!-- Custom Template Editor -->
+    <string name="editor_new_template_title">Új saját sablon</string>
+    <string name="hint_template_name">Sablon neve (pl. Nyaralós lista)</string>
+    <string name="hint_template_desc">Rövid leírás (opcionális)</string>
+    <string name="label_template_items">Tételek a sablonban</string>
+    <string name="btn_add_draft_item">Hozzáadás a sablonhoz</string>
+    <string name="error_template_name_required">Add meg a sablon nevét!</string>
+    <string name="error_template_items_required">Adj hozzá legalább egy tételt a sablonhoz!</string>
+
+    <!-- Frequent Item Editor -->
+    <string name="editor_new_frequent_title">Új gyakori tétel</string>
+</resources>
