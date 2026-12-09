@@ -19,8 +19,12 @@
         <com.google.android.material.appbar.MaterialToolbar
             android:id="@+id/toolbar"
             android:layout_width="match_parent"
-            android:layout_height="?attr/actionBarSize"
+            android:layout_height="wrap_content"
+            android:minHeight="?attr/actionBarSize"
             app:menu="@menu/menu_main_toolbar"
+            app:subtitle="@string/developer_credit"
+            app:subtitleTextAppearance="@style/TextAppearance.Kosarka.LabelMedium"
+            app:subtitleTextColor="@color/md_theme_onSurfaceVariant"
             app:title="@string/app_name"
             app:titleTextAppearance="@style/TextAppearance.Kosarka.TitleLarge"
             app:titleTextColor="@color/md_theme_onSurface" />

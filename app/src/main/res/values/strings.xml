@@ -1,5 +1,6 @@
 <resources>
     <string name="app_name">Kosárka</string>
+    <string name="developer_credit">Alkalmazásfejlesztő: H. Tamás</string>
 
     <!-- Navigation & Toolbar -->
     <string name="nav_lists">Listáim</string>

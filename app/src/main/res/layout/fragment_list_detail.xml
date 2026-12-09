@@ -124,7 +124,7 @@
                 android:clipToPadding="false"
                 android:paddingHorizontal="16dp"
                 android:paddingTop="4dp"
-                android:paddingBottom="96dp" />
+                android:paddingBottom="160dp" />
 
             <LinearLayout
                 android:id="@+id/empty_state_items"
@@ -169,7 +169,10 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="bottom|end"
-        android:layout_margin="16dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="80dp"
         android:backgroundTint="@color/md_theme_primary"
         android:text="@string/add_item_fab"
         android:textColor="@color/md_theme_onPrimary"

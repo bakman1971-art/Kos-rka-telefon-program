@@ -48,11 +48,16 @@ class MainActivity : AppCompatActivity() {
     }
   }
 
+  private var systemBarBottomInset: Int = 0
+
   private fun applyEdgeToEdgeInsets() {
     ViewCompat.setOnApplyWindowInsetsListener(binding.mainRoot) { _, insets ->
       val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
+      systemBarBottomInset = systemBars.bottom
       binding.appBar.updatePadding(top = systemBars.top)
       binding.bottomNavigation.updatePadding(bottom = systemBars.bottom)
+      val inDetail = supportFragmentManager.backStackEntryCount > 0
+      binding.fragmentContainer.updatePadding(bottom = if (inDetail) systemBars.bottom else 0)
       insets
     }
   }
@@ -130,14 +135,17 @@ class MainActivity : AppCompatActivity() {
   private fun syncChromeWithBackStack() {
     val inDetail = supportFragmentManager.backStackEntryCount > 0
     binding.bottomNavigation.visibility = if (inDetail) View.GONE else View.VISIBLE
+    binding.fragmentContainer.updatePadding(bottom = if (inDetail) systemBarBottomInset else 0)
     binding.toolbar.menu.clear()
     if (inDetail) {
       binding.toolbar.setNavigationIcon(R.drawable.ic_back_24)
       binding.toolbar.setNavigationContentDescription(R.string.cd_back)
+      binding.toolbar.subtitle = null
       binding.toolbar.inflateMenu(R.menu.menu_list_detail_toolbar)
     } else {
       binding.toolbar.navigationIcon = null
       binding.toolbar.title = getString(R.string.app_name)
+      binding.toolbar.subtitle = getString(R.string.developer_credit)
       binding.toolbar.inflateMenu(R.menu.menu_main_toolbar)
     }
   }
