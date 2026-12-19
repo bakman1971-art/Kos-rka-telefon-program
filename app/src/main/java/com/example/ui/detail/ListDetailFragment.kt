@@ -1,5 +1,6 @@
 package com.example.ui.detail
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
@@ -203,6 +204,10 @@ class ListDetailFragment : Fragment() {
 
   fun onToolbarMenuAction(itemId: Int): Boolean {
     return when (itemId) {
+      R.id.action_share_list -> {
+        shareList()
+        true
+      }
       R.id.action_clear_checked -> {
         viewModel.clearCheckedItems()
         Snackbar.make(binding.root, R.string.msg_checked_cleared, Snackbar.LENGTH_SHORT).show()
@@ -223,6 +228,36 @@ class ListDetailFragment : Fragment() {
       }
       else -> false
     }
+  }
+
+  private fun shareList() {
+    val state = viewModel.uiState.value
+    val items = state.allItems.filter { !it.isChecked }
+    if (items.isEmpty()) {
+      Snackbar.make(binding.root, R.string.msg_list_empty_share, Snackbar.LENGTH_SHORT).show()
+      return
+    }
+    val listName = state.list?.name ?: getString(R.string.app_name)
+    val text = buildString {
+      appendLine(listName)
+      state.list?.storeOrOccasion?.takeIf { it.isNotBlank() }?.let { appendLine(it) }
+      appendLine()
+      items.forEach { item ->
+        append("- ")
+        append(item.name)
+        append(" (")
+        append(Formatters.formatQuantityWithUnit(item.quantity, item.unit))
+        append(")")
+        if (item.note.isNotBlank()) append(" – ").append(item.note)
+        appendLine()
+      }
+    }.trim()
+    val intent = Intent(Intent.ACTION_SEND).apply {
+      type = "text/plain"
+      putExtra(Intent.EXTRA_SUBJECT, listName)
+      putExtra(Intent.EXTRA_TEXT, text)
+    }
+    startActivity(Intent.createChooser(intent, getString(R.string.share_list_chooser)))
   }
 
   override fun onDestroyView() {

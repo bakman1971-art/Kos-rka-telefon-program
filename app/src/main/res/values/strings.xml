@@ -56,6 +56,9 @@
     <string name="section_in_basket">Kosárban (%1$d)</string>
     <string name="empty_items_title">Ez a lista még üres</string>
     <string name="empty_items_desc">Adj hozzá tételeket alul a „+ Új tétel” gombbal, vagy vegyél fel termékeket a Sablonok fülről.</string>
+    <string name="action_share_list">Lista megosztása</string>
+    <string name="share_list_chooser">Bevásárlólista küldése</string>
+    <string name="msg_list_empty_share">A lista üres, nincs mit megosztani.</string>
     <string name="action_clear_checked">Kipipáltak törlése</string>
     <string name="action_uncheck_all">Összes pipálás visszaállítása</string>
     <string name="snackbar_item_deleted">„%1$s” törölve</string>

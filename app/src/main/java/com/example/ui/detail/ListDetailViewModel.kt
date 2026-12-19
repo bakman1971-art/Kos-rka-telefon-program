@@ -25,6 +25,7 @@ data class ListDetailUiState(
   val totalCount: Int = 0,
   val checkedCount: Int = 0,
   val rows: List<ListDetailRow> = emptyList(),
+  val allItems: List<ShoppingItemEntity> = emptyList(),
   val selectedCategory: ItemCategory? = null
 )
 
@@ -82,6 +83,7 @@ class ListDetailViewModel(
       totalCount = allItems.size,
       checkedCount = allItems.count { it.isChecked },
       rows = rows,
+      allItems = allItems,
       selectedCategory = categoryFilter
     )
   }.stateIn(
